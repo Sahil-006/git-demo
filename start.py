@@ -1,0 +1,1 @@
+print("hello sahil yeh shabbir kya bol raha  hain isko bol samajh aaye aese bol ")      
